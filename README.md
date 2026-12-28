@@ -1,14 +1,14 @@
 # Hi, I'm Temuulen 👋
 
-**Full-stack engineer · Enterprise automation · AI integrations**
+**Forward Deployed Engineer · AI Engineer**
 
-Based in Ulaanbaatar, Mongolia (UTC+8). I build enterprise tools, web platforms, and AI products, working across data models, APIs, interfaces, and deployment.
+Based in Ulaanbaatar, Mongolia (UTC+8). I build AI agents that work inside real company systems, and the parts that make them safe to use: evaluation, guardrails, human approval, and cost control.
 
-[Portfolio](https://www.temuulen.dev/) · [LinkedIn](https://www.linkedin.com/in/temuulen-bayanmunkh-304a93267/) · [Email](mailto:temuulen.developer@gmail.com)
+[Portfolio](https://temuulen.tech) · [LinkedIn](https://www.linkedin.com/in/temuulen-bayanmunkh-304a93267/) · [Email](mailto:temuulen.developer@gmail.com)
 
 ## Professional focus
 
-My professional work covers internal automation and enterprise applications. Outside work, I build web platforms and AI integrations, with a growing focus on backend architecture and system design.
+At work, I build internal platforms for operations teams, from the specification to the on-premises release: AI agents, a release engine, infrastructure discovery, and incident management. Outside work, I build web platforms and AI products.
 
 ## Selected public projects
 
@@ -32,7 +32,7 @@ An e-commerce platform combining a storefront, editorial content, authentication
 
 ## Open-source work
 
-Previously worked at **Fleetbase**, contributing to its open-source logistics platform and related packages. Selected merged contributions:
+Previously worked at **Fleetbase**, with 31 merged pull requests in its open-source logistics platform and related packages. A few of them:
 
 - [Notification registration](https://github.com/fleetbase/fleetops/pull/6)
 - [Fleet operations scheduler](https://github.com/fleetbase/fleetops/pull/12)
@@ -44,8 +44,7 @@ Previously worked at **Fleetbase**, contributing to its open-source logistics pl
 - **Frontend:** React, Next.js, Angular
 - **Backend:** Node.js, NestJS, Express, FastAPI
 - **Data & infrastructure:** PostgreSQL, MySQL, Oracle, Redis, Docker
-- **Integrations:** LLM tool calling, retrieval, payment APIs, enterprise systems
+- **AI:** Claude API, AI SDK, LLM tool calling, evaluation, guardrails, retrieval
+- **Integrations:** Slack, Jira, GitLab, Jenkins, payment APIs
 
-Currently deepening my knowledge of **backend architecture, system design, and distributed systems**.
-
-**Open to remote full-stack and backend roles, and contract work with international teams.** Comfortable with async collaboration.
+**Open to remote forward deployed, AI, and full-stack roles, and contract work with international teams.** Comfortable with async collaboration.
