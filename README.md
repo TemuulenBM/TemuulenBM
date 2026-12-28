@@ -8,7 +8,7 @@ I'm a forward deployed engineer and AI engineer in Ulaanbaatar, Mongolia. I buil
 
 ## What I do at work
 
-I'm the primary engineer of two internal platforms at GrapeCity Mongolia. Their code is private, but you can see how they work on [my site](https://temuulen.tech).
+I'm the primary engineer of two internal platforms at GrapeCity Mongolia. The code is private, but Opsman and the software factory have a place on [my site](https://temuulen.tech).
 
 - **Opsman** is the platform operations engineers use to run servers, services and releases. I built its AI agents, release engine, infrastructure discovery and incident management. The agents only read, and a person approves every action.
 - **A software factory** turns tickets into merge requests in isolated sandboxes. I deployed and extended it: a change that fails its checks stops there, and a second model reviews the rest. What goes in is still my call.
